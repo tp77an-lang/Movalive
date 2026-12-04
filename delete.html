@@ -1,0 +1,21 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Hesap Silme – MovaLive</title><style>
+:root{--bg:#07030f;--ink:#f3ecff;--mute:#a597c9;--pri:#a259ff;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Roboto,sans-serif;padding:18px;max-width:760px;margin:auto}
+h1{font-size:26px;margin:8px 0}h2{font-size:18px;margin:24px 0 6px;color:#c9a8ff}p,li{color:#ddd2f5}a{color:#c08bff}mark{background:#ffd76a;color:#2a1a00;padding:0 4px;border-radius:4px}
+.seg{display:flex;gap:6px;margin-bottom:10px}.seg button{border:1px solid #ffffff30;background:none;color:var(--ink);padding:6px 16px;border-radius:99px}.seg .on{background:#8a3dff;border-color:#8a3dff}
+.upd{color:var(--mute);font-size:14px}
+</style></head><body>
+<div class="seg"><button data-l="tr">Türkçe</button><button data-l="en">English</button></div>
+<section lang="tr"><h1>Hesap Silme</h1><p class="upd">MovaLive hesabınızı ve verilerinizi silmek için:</p>
+<h2>Uygulama içinden</h2><ol><li>MovaLive’ı açın ve giriş yapın.</li><li><b>Profil</b> sekmesinde <b>Hesabım ve ayarlar</b>’a girin.</li><li>En alttaki <b>Hesabı sil</b> düğmesine basıp onaylayın.</li></ol>
+<h2>Uygulamaya erişemiyorsanız</h2><p><mark>[E-POSTA ADRESİNİZ]</mark> adresine, hesabınızla ilişkili Google e-posta adresinden “MovaLive hesap silme talebi” konusuyla yazın. Talebiniz en geç 30 gün içinde sonuçlandırılır.</p>
+<h2>Neler silinir?</h2><ul><li>Profiliniz, kullanıcı adınız, fotoğrafınız ve “hakkında” yazınız;</li><li>özel kaydınızdaki doğum tarihiniz;</li><li>paylaştığınız durumlar ve açtığınız odalar;</li><li>Firebase hesabınız (Google ile giriş kaydı).</li></ul>
+<h2>Neler kalabilir?</h2><p>Daha önce başka kullanıcılara gönderdiğiniz mesajlar karşı tarafın sohbetinde görünmeye devam edebilir. Güvenlik amacıyla yapılmış şikâyet kayıtları gerekli süre saklanabilir.</p></section><section lang="en" hidden><h1>Delete Account</h1><p class="upd">To delete your MovaLive account and data:</p>
+<h2>In the app</h2><ol><li>Open MovaLive and sign in.</li><li>On the <b>Profile</b> tab open <b>Account &amp; settings</b>.</li><li>Tap <b>Delete account</b> at the bottom and confirm.</li></ol>
+<h2>If you cannot access the app</h2><p>Email <mark>[YOUR EMAIL]</mark> from the Google email address linked to your account with the subject “MovaLive account deletion request”. Your request will be completed within 30 days.</p>
+<h2>What is deleted?</h2><ul><li>Your profile, username, photo and “about” text;</li><li>your date of birth in your private record;</li><li>statuses you shared and rooms you opened;</li><li>your Firebase account (Google sign-in record).</li></ul>
+<h2>What may remain?</h2><p>Messages you previously sent to other users may remain visible in their chats. Report records made for safety may be kept as long as needed.</p></section><script>
+function lang(l){document.querySelectorAll("section[lang]").forEach(s=>s.hidden=s.lang!=l);document.querySelectorAll(".seg button").forEach(b=>b.classList.toggle("on",b.dataset.l==l));document.documentElement.lang=l}
+document.querySelectorAll(".seg button").forEach(b=>b.addEventListener("click",()=>lang(b.dataset.l)));
+lang((navigator.language||"tr").toLowerCase().startsWith("tr")?"tr":"en");
+</script></body></html>
